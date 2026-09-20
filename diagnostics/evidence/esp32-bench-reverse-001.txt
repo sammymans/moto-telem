@@ -1,0 +1,20 @@
+Reverse-direction physical CAN bench test — user-reported result
+
+Motorcycle disconnected. Original ESP32 dev board + MCP2562FD connected to
+SH-C31G. Both configured for 500 kbit/s classic CAN, normal mode.
+ESP32 sketch: TRANSMIT_TEST_FRAMES = false; GPIO21 TX, GPIO22 RX.
+Laptop command prepared for this test: uv run scripts/listen_can.py --bench-send
+Expected standard ID 0x321, DLC 8, payload 10 20 30 40 50 60 70 80.
+
+User pasted this exact ESP32 Serial Monitor output:
+RX ID=0x321 STD DLC=8 DATA=10 20 30 40 50 60 70 80
+
+PASS: the independent ESP32 receiver reports the exact test frame. This
+demonstrates physical transmission through the SH-C31G and reception through
+the MCP2562FD into the ESP32. Evidence is user-provided serial output; the
+assistant did not capture the serial port or run this reverse probe directly.
+
+Together with esp32-bench-001.jsonl, both physical directions have passed
+with the current 500 kbit/s configuration. This does not verify every firmware
+mode, eliminate intermittent faults, resolve DFU startup, or establish the
+motorcycle connector/protocol or why earlier motorcycle tests were silent.

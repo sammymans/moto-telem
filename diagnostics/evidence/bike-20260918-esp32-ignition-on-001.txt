@@ -1,0 +1,10 @@
+Source: Serial Monitor output pasted by the owner on 2026-09-18.
+Owner stated ignition was ON; instructed engine OFF. Not an automated serial capture.
+Owner subsequently confirmed: only ESP32/transceiver connected to the bike;
+SH-C31G was disconnected from the CAN wires.
+
+Submitted once: 0x7DF STD 02 01 00 00 00 00 00 00; awaiting hardware result.
+TX_SUCCESS: another CAN node acknowledged the frame. This is not an OBD reply.
+Alerts=0x2
+TEC=0 REC=0 TX_failed=0 bus_errors=0 arbitration_lost=0 RX_missed=0
+Stop: ESP_OK; uninstall: ESP_OK. Probe finished; reset board to re-arm.

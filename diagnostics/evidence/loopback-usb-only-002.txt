@@ -1,0 +1,43 @@
+2026-09-16 — home, all motorcycle wires disconnected, USB only.
+Existing firmware manually started from DFU; no flashing or erasing.
+No USB reset in the following tests. Each test stopped CAN in finally.
+
+Timing in all tests: prop_seg=1, phase_seg1=15, phase_seg2=3, sjw=1, brp=17.
+170 MHz / (17 * (1 + 1 + 15 + 3)) = 500000 bit/s; sample point 85%.
+
+uv run python -m scripts.check_loopback
+Internal loopback at 500000 bit/s. Test ID=0x123 DATA=e7 86 dc f3 1f e0 58 fe
+TX echo received; not counted as loopback reception.
+CAN stopped.
+Loopback error: No matching RX frame within two seconds; loopback not verified
+Exit 1.
+
+uv run python /private/tmp/moto-telem-library-loopback.py
+Library loopback flags=3, 500000 bit/s, payload=26c2855986947c67
+echo_id=0x00000000 can_id=0x123 dlc=8 data=26c2855986947c67
+CAN stopped.
+FAIL: no matching RX within two seconds
+Library loopback flags=19, 500000 bit/s, payload=959af07e6fe70af4
+echo_id=0x00000000 can_id=0x123 dlc=8 data=959af07e6fe70af4
+CAN stopped.
+FAIL: no matching RX within two seconds
+
+Library cross-check used installed GsUsb.set_timing/send/read and GsUsbFrame.
+Manual host-format and CAN mode requests bypassed GsUsb.start's USB reset.
+Flags 3 = listen-only + loopback; flags 19 also enables hardware timestamps.
+The library catches USB read errors and returns False, so its negative result
+does not separately rule out a USB read problem. Our direct test catches only
+USB timeouts. Neither test received the exact payload with RX echo_id=ffffffff.
+
+Reference source reviewed:
+https://github.com/tymmothy/candleLight_fw_canable_v2_fd/blob/master/src/can.c
+https://github.com/tymmothy/candleLight_fw_canable_v2_fd/blob/master/src/usbd_gs_can.c
+This source rejects tseg1 >16 or tseg2 >8, ignoring failure in the USB handler.
+Previous settings (tseg1=135, tseg2=34, brp=2) exceeded those checks despite
+fitting the adapter's advertised limits. Installed firmware revision is unknown;
+we have not established that it contains this bug. Smaller settings did not
+resolve loopback. Listener and loopback now use the smaller settings.
+
+Conclusion: loopback still unverified with two host implementations. USB control
+and frame echoes work; external CAN reception, actual bus timing, and physical
+transceiver remain unverified. This does not prove a hardware defect.

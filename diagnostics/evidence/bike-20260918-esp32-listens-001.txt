@@ -1,0 +1,36 @@
+2026-09-18 — Test 1: adapter transmits, ESP32 listens
+
+Owner followed the reverse-check instructions with the existing field firmware
+and wiring. Instructions were ignition ON, engine OFF, R120 OFF, reset ESP32
+to LISTEN ONLY READY, and do not enter p. No firmware changes were made.
+
+Owner-pasted ESP32 Serial Monitor line (leading R is absent in the supplied text):
+
+X ID=0x7DF STD DLC=8 DATA=02 01 00 00 00 00 00 00
+
+Owner-pasted laptop command/output:
+
+uv run scripts/listen_can.py --obd --output diagnostics/bike-esp-listens-001.jsonl
+canable2 gs_usb | 500000 bit/s | NORMAL (ACKs/error signalling enabled) | for 2s
+Timing: sample point 85%, BRP 17, TSEG1 16, TSEG2 3, SJW 1
+OBD probe 'supported': ignition ON, bike stationary; engine may be stopped or idling.
+Up to 1 USB submission(s); hardware retries may occur until CAN stops.
+  ELAPSED      CAN ID   TYPE   DLC  DATA
+Submitted 0x7DF STD: 02 01 00 00 00 00 00 00 (1/1)
+Adapter TX echo received (not an ECU reply).
+Received 0 CAN frames; 0 error frames.
+No valid service 01/PID 00 ECU reply received. CAN stopped.
+
+The host capture diagnostics/bike-esp-listens-001.jsonl was independently checked
+and is zero bytes. That file records adapter RX, not ESP32 Serial Monitor.
+
+Interpretation:
+- The exact request observed on ESP32 establishes readable physical adapter
+  transmission and ESP32 reception with the current field firmware/wiring.
+- The host's own transmitted request is counted separately as a TX echo, not RX.
+  Zero host RX does not contradict successful reception by ESP32.
+- The ESP32 line is our request, not a bike response. No bike reply is observed.
+- Together with Test 2, both test devices have now demonstrated transmit/receive
+  in the field setup. Earlier ESP32-only TX_SUCCESS established bike-node ACK.
+- These observations do not identify the bike node or establish Mode 01 support.
+  Next investigation is exact bike variant, connector/module, and diagnostic protocol.

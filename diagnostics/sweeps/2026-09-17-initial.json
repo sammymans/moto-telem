@@ -1,0 +1,1006 @@
+{
+  "started_utc": "2026-09-17T16:20:03.696278+00:00",
+  "source": "https://github.com/particle-iot/blueprint-tracker-can/blob/main/firmware/src/main.cpp",
+  "adapter_serial": "0014003730364B0238323833",
+  "status": "interrupted",
+  "max_requests_per_case": 3,
+  "receive_window_s": 2,
+  "minimum_request_interval_ms": 100,
+  "gap_s": 1,
+  "cases": [
+    {
+      "number": 1,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:03.696565+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 2,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:06.758329+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 3,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "supported",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:09.833488+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 4,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "supported",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:12.909208+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 5,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "physical-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:15.976814+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 6,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "physical-rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:19.058694+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 7,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "physical",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:22.123851+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 8,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "physical",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:25.202449+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 9,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:28.272944+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 10,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended-rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:31.320045+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 11,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:34.414037+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 12,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:37.511065+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 13,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended-physical-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:40.582807+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 14,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended-physical-rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:43.637326+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 15,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended-physical",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:46.697667+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 16,
+      "bitrate": 500000,
+      "sample_point": 85,
+      "probe": "extended-physical",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:49.805559+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 17,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:52.873510+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 18,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:55.976065+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 19,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "supported",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:20:59.088525+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 20,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "supported",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:02.188837+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 21,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "physical-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:05.258983+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 22,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "physical-rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:08.350841+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 23,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "physical",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:11.433822+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 24,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "physical",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:14.534478+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 25,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:17.608665+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 26,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended-rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:20.704023+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 27,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:23.788889+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 28,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:26.874752+00:00",
+      "request_id": "0x18db33f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 29,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended-physical-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:29.978167+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 30,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended-physical-rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:33.058468+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 31,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended-physical",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:36.142382+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 32,
+      "bitrate": 500000,
+      "sample_point": 80,
+      "probe": "extended-physical",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:39.210143+00:00",
+      "request_id": "0x18da10f1",
+      "extended": true,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 33,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:42.244047+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 34,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "rpm",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:45.324871+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010c0000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 35,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "supported",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:48.391958+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "00",
+      "payload": "020100cccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 36,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "supported",
+      "padding": "00",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:51.452065+00:00",
+      "request_id": "0x7df",
+      "extended": false,
+      "pid": "00",
+      "payload": "0201000000000000",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 37,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "physical-rpm",
+      "padding": "CC",
+      "status": "no_response",
+      "started_utc": "2026-09-17T16:21:54.515860+00:00",
+      "request_id": "0x7e0",
+      "extended": false,
+      "pid": "0C",
+      "payload": "02010ccccccccccc",
+      "result": {
+        "received": 0,
+        "errors": 0,
+        "obd_replies": 0,
+        "tx_echoes": 3,
+        "submitted": 3,
+        "interrupted": false
+      }
+    },
+    {
+      "number": 38,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "physical-rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 39,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "physical",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 40,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "physical",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 41,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended-rpm",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 42,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended-rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 43,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 44,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 45,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended-physical-rpm",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 46,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended-physical-rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 47,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended-physical",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 48,
+      "bitrate": 250000,
+      "sample_point": 85,
+      "probe": "extended-physical",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 49,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "rpm",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 50,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 51,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "supported",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 52,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "supported",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 53,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "physical-rpm",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 54,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "physical-rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 55,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "physical",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 56,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "physical",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 57,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended-rpm",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 58,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended-rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 59,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 60,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 61,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended-physical-rpm",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 62,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended-physical-rpm",
+      "padding": "00",
+      "status": "not_run"
+    },
+    {
+      "number": 63,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended-physical",
+      "padding": "CC",
+      "status": "not_run"
+    },
+    {
+      "number": 64,
+      "bitrate": 250000,
+      "sample_point": 80,
+      "probe": "extended-physical",
+      "padding": "00",
+      "status": "not_run"
+    }
+  ],
+  "finished_utc": "2026-09-17T16:21:57.038266+00:00"
+}

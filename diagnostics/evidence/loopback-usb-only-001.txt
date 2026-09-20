@@ -1,0 +1,13 @@
+Command: uv run python -m scripts.check_loopback
+Setup: owner confirmed motorcycle disconnected; USB only.
+Adapter was in DFU after reconnect. Existing firmware started with the previously used leave-DFU command; no flash/erase. Normal USB registry ID: 0x100573d43.
+
+Internal loopback at 500000 bit/s. Test ID=0x123 DATA=d3 d0 6b 47 dc 8f 0c 46
+TX echo received; not counted as loopback reception.
+CAN stopped.
+Loopback error: No matching RX frame within two seconds; loopback not verified
+
+Exit code: 1
+Post-test USB: canable2 gs_usb, registry ID 0x100573d43, no observed re-enumeration.
+Mode flags: 3 (LISTEN_ONLY | LOOP_BACK). This maps to FDCAN internal loopback in the examined tymmothy/candleLight_fw_canable_v2_fd source, but the exact source revision of the installed older firmware is not established.
+Interpretation: internal loopback reception was not demonstrated. This test does not implicate motorcycle wiring, and does not distinguish unsupported/broken firmware loopback, host configuration, or controller faults. It does not prove the external CAN transceiver is defective.

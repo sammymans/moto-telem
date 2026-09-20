@@ -1,0 +1,29 @@
+Source: two Serial Monitor excerpts pasted by the owner on 2026-09-18.
+Not a complete or automated capture. Headings below are record annotations.
+User reported ignition ON; engine OFF instructed. ESP32-only test continued
+from the confirmed adapter-disconnected setup; no topology change was reported.
+
+Excerpt containing case 9 (starts partway through an earlier case):
+TX_SUCCESS: another CAN node acknowledged the frame. This is not an OBD reply.
+Alerts=0x2 RX=0
+TEC=0 REC=0 TX_failed=0 bus_errors=0 arbitration_lost=0 RX_missed=0
+Stop: ESP_OK; uninstall: ESP_OK.
+
+[9/11] 29-bit functional RPM
+Submitted once: 0x18DB33F1 EXT 02 01 0C 00 00 00 00 00; awaiting hardware result.
+TX_SUCCESS: another CAN node acknowledged the frame. This is not an OBD reply.
+Alerts=0x2 RX=0
+TEC=0 REC=0 TX_failed=0 bus_errors=0 arbitration_lost=0 RX_missed=0
+Stop: ESP_OK; uninstall: ESP_OK.
+
+Excerpt containing case 11 and final suite summary (pasted in preceding message):
+Stop: ESP_OK; uninstall: ESP_OK.
+
+[11/11] 29-bit physical RPM
+Submitted once: 0x18DA10F1 EXT 02 01 0C 00 00 00 00 00; awaiting hardware result.
+TX_SUCCESS: another CAN node acknowledged the frame. This is not an OBD reply.
+Alerts=0x2 RX=0
+TEC=0 REC=0 TX_failed=0 bus_errors=0 arbitration_lost=0 RX_missed=0
+Stop: ESP_OK; uninstall: ESP_OK.
+Suite complete: all requests acknowledged; no RX frames observed.
+Cases attempted: 11/11. Reset board to re-arm.

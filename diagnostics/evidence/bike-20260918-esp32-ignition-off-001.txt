@@ -1,0 +1,10 @@
+Source: Serial Monitor output pasted by the owner on 2026-09-18.
+Owner stated ignition was OFF for this attempt. Not an automated serial capture.
+
+LISTEN ONLY: RX=0 bus_errors=1 RX_missed=0
+Submitted once: 0x7DF STD 02 01 00 00 00 00 00 00; awaiting hardware result.
+TX_FAILED: single attempt failed; missing ACK, bus error, or arbitration loss may be responsible.
+Alerts=0x600
+BUS_ERROR (not necessarily an ACK error)
+TEC=8 REC=0 TX_failed=1 bus_errors=1 arbitration_lost=0 RX_missed=0
+Stop: ESP_OK; uninstall: ESP_OK. Probe finished; reset board to re-arm.

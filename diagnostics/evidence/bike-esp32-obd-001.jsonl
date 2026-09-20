@@ -1,0 +1,11 @@
+{"elapsed_s": 7.869925, "id": "0x7df", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "0201000000000000"}
+{"elapsed_s": 10.38059, "id": "0x7df", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "02010c0000000000"}
+{"elapsed_s": 12.89157, "id": "0x7df", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "02010d0000000000"}
+{"elapsed_s": 15.402394, "id": "0x7df", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "0201050000000000"}
+{"elapsed_s": 17.913339, "id": "0x7df", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "0201110000000000"}
+{"elapsed_s": 20.424107, "id": "0x7e0", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "0201000000000000"}
+{"elapsed_s": 22.935073, "id": "0x7e0", "extended": false, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "02010c0000000000"}
+{"elapsed_s": 25.445963, "id": "0x18db33f1", "extended": true, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "0201000000000000"}
+{"elapsed_s": 27.95687, "id": "0x18db33f1", "extended": true, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "02010c0000000000"}
+{"elapsed_s": 30.467802, "id": "0x18da10f1", "extended": true, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "0201000000000000"}
+{"elapsed_s": 32.978687, "id": "0x18da10f1", "extended": true, "remote": false, "error": false, "channel": 0, "dlc": 8, "data": "02010c0000000000"}

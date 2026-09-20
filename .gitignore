@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local adapter firmware backup and other machine-specific artifacts.
+/.local/
+
+# Raw field runs stay local; curate useful evidence into diagnostics/evidence
+# and sweep summaries into diagnostics/sweeps before committing.
+/diagnostics/*.jsonl
+/diagnostics/obd-suite-*/
