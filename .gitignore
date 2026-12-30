@@ -10,3 +10,11 @@ __pycache__/
 # and sweep summaries into diagnostics/sweeps before committing.
 /diagnostics/*.jsonl
 /diagnostics/obd-suite-*/
+
+# KiCad local preferences, backups, and autosaves.
+/hardware/**/*.kicad_prl
+/hardware/**/*.bak
+/hardware/**/*-backups/
+/hardware/**/*.lck
+/hardware/**/_autosave-*
+/hardware/**/#auto_saved_files#

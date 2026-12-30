@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "moto-telem_RevA") (type "KiCad") (uri "${KIPRJMOD}/../moto-telem_RevA.kicad_sym") (options "") (descr ""))
+)
