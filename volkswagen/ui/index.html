@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golf live OBD2</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">Volkswagen Golf · OBD2</p>
+      <h1>Live gauges</h1>
+    </div>
+    <div class="status-block">
+      <span id="status-pill" class="pill">starting</span>
+      <p id="source-line">Waiting for data…</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="gauges">
+      <article class="gauge-card">
+        <h2>Engine speed</h2>
+        <svg viewBox="0 0 200 120" class="gauge" aria-hidden="true">
+          <path d="M20 110 A80 80 0 0 1 180 110" class="track"></path>
+          <path id="rpm-arc" d="M20 110 A80 80 0 0 1 180 110" class="value-arc"></path>
+          <line id="rpm-needle" x1="100" y1="110" x2="100" y2="40" class="needle"></line>
+        </svg>
+        <p class="reading"><span id="rpm-value">—</span> <small>rpm</small></p>
+      </article>
+      <article class="gauge-card">
+        <h2>Road speed</h2>
+        <svg viewBox="0 0 200 120" class="gauge" aria-hidden="true">
+          <path d="M20 110 A80 80 0 0 1 180 110" class="track"></path>
+          <path id="speed-arc" d="M20 110 A80 80 0 0 1 180 110" class="value-arc speed"></path>
+          <line id="speed-needle" x1="100" y1="110" x2="100" y2="40" class="needle"></line>
+        </svg>
+        <p class="reading"><span id="speed-value">—</span> <small>km/h</small></p>
+      </article>
+    </section>
+
+    <section class="tiles" id="tiles">
+      <article><h3>Coolant</h3><p id="coolant">—</p></article>
+      <article><h3>Throttle</h3><p id="throttle">—</p></article>
+      <article><h3>Intake air</h3><p id="intake">—</p></article>
+      <article><h3>Fuel level</h3><p id="fuel">—</p></article>
+      <article><h3>Battery</h3><p id="voltage">—</p></article>
+      <article><h3>Engine load</h3><p id="load">—</p></article>
+      <article><h3>MAP</h3><p id="map">—</p></article>
+      <article><h3>MAF</h3><p id="maf">—</p></article>
+    </section>
+
+    <section class="lower">
+      <article class="panel">
+        <h2>Trouble codes</h2>
+        <p class="muted">Read-only Mode 03 / 07. This UI never clears codes.</p>
+        <div class="dtc-grid">
+          <div>
+            <h3>Stored</h3>
+            <ul id="stored-dtcs"><li class="muted">none</li></ul>
+          </div>
+          <div>
+            <h3>Pending</h3>
+            <ul id="pending-dtcs"><li class="muted">none</li></ul>
+          </div>
+        </div>
+        <p id="mil-line" class="muted">MIL status unknown</p>
+      </article>
+      <article class="panel">
+        <h2>Supported PIDs</h2>
+        <p id="supported" class="pid-list muted">Discovering…</p>
+        <h2>RPM history</h2>
+        <canvas id="history" width="480" height="120"></canvas>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Motorcycle telemetry in this repo is a separate project. This page reads the Golf through the SH-C31G.
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
